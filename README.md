@@ -29,7 +29,7 @@
 ##
 
 <div align="center">
-  <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/powerup.gif" height="40" valign="middle"/>
+  <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/powerup.gif" height="20" valign="middle"/>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=1&pause=999999&color=FFFFFF&center=true&vCenter=true&repeat=false&width=300&height=30&lines=Featured+Projects" valign="middle"/>
 </div>
 
