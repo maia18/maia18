@@ -22,18 +22,15 @@
   <a href="..."><img align="center" height="45" width="50" src="https://user-images.githubusercontent.com/74038190/212280805-9bcb336b-8c55-46a8-abf8-ff286ab55472.gif"></a>
   <a href="..."><img align="center" height="45" width="50" src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif"></a>
   <a href="..."><img align="center" height="45" width="100" src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif"></a>
-  <a href="https://www.w3schools.com/git/git_intro.asp?remote=github"><img align="center" height="45" width="50" src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif"></a>
+  <a href="https://www.w3schools.com/git/git_intro.asp?remote=github"><img align="center" height="45" width="50" src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif"></a> 
   <a href="https://code.visualstudio.com"><img align="center" height="45" width="50" src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif"></a>
 </div>
 
 ##
 
 <div align="center">
-  <!-- <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/powerup.gif" height="40" valign="middle"/> -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=1&pause=999999&color=FFFFFF&center=true&vCenter=true&repeat=false&width=300&height=30&lines=Featured+Projects" valign="middle"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3500&pause=2000&color=FFFFFF&center=true&vCenter=true&repeat=true&width=400&height=50&lines=Featured+Projects" alt="Featured Projects"/>
 </div>
-
-
 
 **[Evalytics](https://github.com/maia18/evalytics)**
 
