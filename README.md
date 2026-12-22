@@ -9,8 +9,6 @@
 <br>
 <div>
   <a href="https://www.linkedin.com/in/nelson-kauê-b59290263/"><img src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" alt="Linkedin"  width="40"></a>
-  <a href="https://www.instagram.com/_kaue20_/"><img src="https://user-images.githubusercontent.com/74038190/235294013-a33e5c43-a01c-43f6-b44d-a406d8b4ab75.gif" alt="Instagram" width="40"></a>
-  <a href="https://open.spotify.com/user/31tr3qwq2binqletd6hot5tkhhoq?si=82d5e698f124440b"><img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaGhybnpndmV2NWV4ejR2MTMwdDM3eXo1cW1qbWNrM2VrNzhrbGwyeiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/EFGXDUBXcUd131C0CR/giphy.gif" alt="Spotify" width="40"></a>
 </div>
 <br>
 
